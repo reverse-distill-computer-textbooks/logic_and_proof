@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 235" role="img" aria-labelledby="title desc">
+<title id="title">Per-device compatibility differs from one common channel</title>
+<desc id="desc">Device zero can use channel zero only. Device one can use channel one only. Thus each device has a channel but neither channel serves both.</desc>
+<rect x="1" y="1" width="598" height="233" rx="16" fill="#f2f6ff" stroke="#455d89"/>
+<g font-family="system-ui,sans-serif" font-size="23" fill="#182642" text-anchor="middle">
+<text y="52"><tspan x="255">Channel 0</tspan><tspan x="451">Channel 1</tspan></text>
+<text y="107"><tspan x="100">Device 0</tspan><tspan x="255" fill="#17623a">Yes</tspan><tspan x="451">No</tspan></text>
+<text y="150"><tspan x="100">Device 1</tspan><tspan x="255">No</tspan><tspan x="451" fill="#17623a">Yes</tspan></text>
+<text x="300" y="201" font-size="20">Both rows have a yes; neither column has two.</text>
+</g>
+<path d="M28 67H572 M28 169H572" stroke="#455d89"/>
+</svg>

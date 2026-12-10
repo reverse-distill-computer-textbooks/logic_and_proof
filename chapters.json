@@ -1,0 +1,127 @@
+[
+  {
+    "title": "Start here",
+    "file": "chapters/start.md",
+    "part": "Guide"
+  },
+  {
+    "title": "01 · Introduction",
+    "file": "chapters/01.md",
+    "part": "Propositional logic"
+  },
+  {
+    "title": "02 · Propositional Logic",
+    "file": "chapters/02.md",
+    "part": "Propositional logic"
+  },
+  {
+    "title": "03 · Natural Deduction for Propositional Logic",
+    "file": "chapters/03.md",
+    "part": "Propositional logic"
+  },
+  {
+    "title": "04 · Propositional Logic in Lean",
+    "file": "chapters/04.md",
+    "part": "Propositional logic"
+  },
+  {
+    "title": "05 · Classical Reasoning",
+    "file": "chapters/05.md",
+    "part": "Propositional logic"
+  },
+  {
+    "title": "06 · Semantics of Propositional Logic",
+    "file": "chapters/06.md",
+    "part": "Propositional logic"
+  },
+  {
+    "title": "07 · First Order Logic",
+    "file": "chapters/07.md",
+    "part": "First-order logic"
+  },
+  {
+    "title": "08 · Natural Deduction for First Order Logic",
+    "file": "chapters/08.md",
+    "part": "First-order logic"
+  },
+  {
+    "title": "09 · First Order Logic in Lean",
+    "file": "chapters/09.md",
+    "part": "First-order logic"
+  },
+  {
+    "title": "10 · Semantics of First Order Logic",
+    "file": "chapters/10.md",
+    "part": "First-order logic"
+  },
+  {
+    "title": "11 · Sets",
+    "file": "chapters/11.md",
+    "part": "Sets, relations, and functions"
+  },
+  {
+    "title": "12 · Sets in Lean",
+    "file": "chapters/12.md",
+    "part": "Sets, relations, and functions"
+  },
+  {
+    "title": "13 · Relations",
+    "file": "chapters/13.md",
+    "part": "Sets, relations, and functions"
+  },
+  {
+    "title": "14 · Relations in Lean",
+    "file": "chapters/14.md",
+    "part": "Sets, relations, and functions"
+  },
+  {
+    "title": "15 · Functions",
+    "file": "chapters/15.md",
+    "part": "Sets, relations, and functions"
+  },
+  {
+    "title": "16 · Functions in Lean",
+    "file": "chapters/16.md",
+    "part": "Sets, relations, and functions"
+  },
+  {
+    "title": "17 · The Natural Numbers and Induction",
+    "file": "chapters/17.md",
+    "part": "Mathematics and foundations"
+  },
+  {
+    "title": "18 · The Natural Numbers and Induction in Lean",
+    "file": "chapters/18.md",
+    "part": "Mathematics and foundations"
+  },
+  {
+    "title": "19 · Elementary Number Theory",
+    "file": "chapters/19.md",
+    "part": "Mathematics and foundations"
+  },
+  {
+    "title": "20 · Combinatorics",
+    "file": "chapters/20.md",
+    "part": "Mathematics and foundations"
+  },
+  {
+    "title": "21 · The Real Numbers",
+    "file": "chapters/21.md",
+    "part": "Mathematics and foundations"
+  },
+  {
+    "title": "22 · The Infinite",
+    "file": "chapters/22.md",
+    "part": "Mathematics and foundations"
+  },
+  {
+    "title": "23 · Axiomatic Foundations",
+    "file": "chapters/23.md",
+    "part": "Mathematics and foundations"
+  },
+  {
+    "title": "24 · Appendix: Natural Deduction Rules",
+    "file": "chapters/24.md",
+    "part": "Reference"
+  }
+]
